@@ -1,4 +1,0 @@
-Welcome to GitHub Practical 7.
-This is my first new file created directly on GitHub.
-Learning repository management.
-GitHub helps developers collaborate and manage projects.
